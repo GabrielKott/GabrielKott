@@ -25,6 +25,8 @@
 |---|---|---|
 | [StreamLedger](https://github.com/FiapinhosProjects/StreamLedger) | Dashboard financeiro para streamers — vencedor do NEXT FIAP 2026 | Next.js · TypeScript · Tailwind CSS |
 | [Lírios](https://gabrielkott.github.io/lirios/) | Buquê 3D interativo feito de palavras, com música | Three.js · WebGL · GLSL |
+| [TaskFlow API](https://github.com/GabrielKott/taskflow-api) | API REST de tarefas com testes e CI | TypeScript · Node.js |
+| [SST Checklist](https://gabrielkott.github.io/sst-checklist/) | Checklist de inspeção de SST baseado nas NRs | JavaScript · HTML · CSS |
 | [Portfólio](https://gabrielkott.github.io) | Site pessoal com projetos e trajetória | HTML · CSS · JavaScript |
 | [Gênesis Wood Work](https://github.com/GabrielKott/genesis-wood-work) | Projeto de identidade visual | Branding · Design |
 

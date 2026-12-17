@@ -4,7 +4,7 @@
 
 **Estudante de Sistemas de Informação na FIAP · Sorocaba/SP**
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gabrielkott.github.io-39FF14?style=for-the-badge&logo=githubpages&logoColor=black)](https://gabrielkott.github.io)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gabrielkott.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://gabrielkott.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Kott-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-kott-3494342ab)
 [![E-mail](https://img.shields.io/badge/E--mail-gabrielkott%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:gabrielkott@outlook.com)
 
@@ -53,8 +53,8 @@
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=GabrielKott&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1a1a&title_color=39FF14&icon_color=39FF14&text_color=ffffff)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielKott&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1a1a&title_color=39FF14&text_color=ffffff)
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=GabrielKott&show_icons=true&hide_border=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielKott&layout=compact&hide_border=true)
 
 </div>
 
